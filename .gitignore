@@ -1,0 +1,48 @@
+# Course specifications and personal explanation/study documents
+VHDL_Projects.pdf
+*.pdf
+*.docx
+*.doc
+*.html
+*.htm
+notes/
+explanations/
+study_docs/
+*.zip
+
+# Vivado / Xilinx artifacts
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.xpr.bak
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.hbs/
+vivado*.log
+vivado*.jou
+xsim.dir/
+webtalk*
+
+# GHDL / ModelSim / simulator outputs
+*.cf
+*.o
+*.vcd
+*.ghw
+work/
+transcript
+vsim.wlf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+*~
