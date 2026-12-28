@@ -30,6 +30,6 @@ This project models a Complex Instruction Set Computer (CISC) whose control unit
 
 | Phase | Focus | Owner |
 | :--- | :--- | :--- |
-| [Phase 1](phases/phase-1.md) | Datapath, Registers (`PC`, `IR`, `MAR`, `MDR`), `ALU`, and `Main Memory` | Alireza Abasi |
-| [Phase 2](phases/phase-2.md) | Microprogrammed Control Unit (`Control Memory` and `Microsequencer`) | Abolfazl Samarghandi |
+| [Phase 1](phases/phase-1.md) | Datapath, Registers (`PC`, `IR`, `MAR`, `MDR`), `ALU`, and `Main Memory` | Abolfazl Samarghandi |
+| [Phase 2](phases/phase-2.md) | Microprogrammed Control Unit (`Control Memory` and `Microsequencer`) | Alireza Abasi |
 | [Phase 3](phases/phase-3.md) | Top-Level Integration, Vivado Verification, Waveforms, and Cycle Analysis | Mostafa Sadidi |

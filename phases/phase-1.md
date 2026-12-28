@@ -1,6 +1,6 @@
 # Phase 1: Datapath, Registers, ALU & Main Memory
 
-**Owner:** Alireza Abasi  
+**Owner:** Abolfazl Samarghandi  
 **Scope:** Core datapath hardware, memory array, and per-module unit verification.
 
 ## Objectives

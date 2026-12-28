@@ -1,6 +1,6 @@
 # Phase 2: Microprogrammed Control Unit
 
-**Owner:** Abolfazl Samarghandi  
+**Owner:** Alireza Abasi  
 **Scope:** `Control Memory`, `Microsequencer`, microinstruction architecture, and unit verification.
 
 ## Objectives
